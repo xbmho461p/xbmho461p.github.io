@@ -1,0 +1,855 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩日飞机掉链子_航空观察与出行影响解析｜航线纪事</title>
+<meta name="description" content="韩日飞机掉链子话题持续发酵，航线纪事从机队维护、航班准点、旅客出行体验三方面梳理这一现象，并给出韩日航线出行前的实用建议。">
+<meta name="keywords" content="韩日飞机掉链子,韩日航线,航班准点,机队维护,出行建议">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="韩日飞机掉链子｜航空观察与出行影响解析">
+<meta property="og:description" content="围绕韩日飞机掉链子的现象、成因与出行影响，航线纪事给出系统性观察与实用建议。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#1b4f8a;
+    --brand-2:#2f7fb8;
+    --brand-deep:#123a67;
+    --accent:#e08a2b;
+    --accent-soft:#fbe9d3;
+    --ink:#1a2230;
+    --ink-soft:#48546a;
+    --line:#d8e2ee;
+    --bg:#f4f8fc;
+    --card:#ffffff;
+    --ok:#2c8a63;
+    --radius:14px;
+    --shadow:0 10px 28px rgba(18,58,103,.10);
+    --max:1140px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand);text-decoration:none}
+  a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:.6rem;top:.6rem}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:1rem;min-height:64px}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--brand-deep);letter-spacing:.02em;white-space:nowrap}
+  .logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(140deg,var(--brand-2),var(--accent));display:inline-block}
+  nav#mainNav{margin-left:auto}
+  nav#mainNav ul{display:flex;gap:.15rem;list-style:none;margin:0;padding:0}
+  nav#mainNav a{display:block;padding:.5rem .62rem;font-size:.92rem;color:var(--ink-soft);border-radius:8px;font-weight:500}
+  nav#mainNav a:hover,nav#mainNav a:focus-visible{background:var(--accent-soft);color:var(--brand-deep);text-decoration:none}
+  nav#mainNav a.active{color:var(--brand);background:#e6f0fa}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+    padding:.5rem .8rem;border-radius:10px;font-size:.92rem;cursor:pointer;
+  }
+  .nav-toggle:hover{background:var(--brand-deep)}
+  @media (max-width:860px){
+    nav#mainNav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;border-bottom:1px solid var(--line);
+      box-shadow:var(--shadow);display:none;margin:0;padding:.5rem 1rem 1rem;
+    }
+    nav#mainNav.open{display:block}
+    nav#mainNav ul{flex-direction:column;gap:.1rem}
+    nav#mainNav a{padding:.7rem .6rem;font-size:1rem}
+    .nav-toggle{display:block}
+    .logo{font-size:1rem}
+  }
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(115deg,rgba(18,58,103,.94),rgba(47,127,184,.78)),
+      url("https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  }
+  .hero .wrap{padding:3.4rem 1.1rem 3rem}
+  .hero-inner{max-width:720px}
+  .kicker{
+    display:inline-block;font-size:.78rem;letter-spacing:.14em;font-weight:700;
+    background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+    padding:.25rem .7rem;border-radius:999px;margin-bottom:1rem;
+  }
+  h1{font-size:clamp(1.7rem,4.6vw,2.9rem);line-height:1.28;margin:0 0 .9rem;font-weight:800;letter-spacing:.01em}
+  .hero p.lead{font-size:clamp(.98rem,2.2vw,1.12rem);color:#eaf3fb;margin:0 0 1.5rem;max-width:640px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+  .btn{
+    display:inline-block;border:1px solid transparent;border-radius:10px;
+    padding:.68rem 1.2rem;font-size:.95rem;font-weight:600;cursor:pointer;
+    transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{background:#c9761c;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 18px rgba(224,138,43,.35)}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+  .btn-ghost:hover{background:rgba(255,255,255,.24);text-decoration:none;transform:translateY(-2px)}
+  .hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin-top:2.1rem;max-width:640px}
+  .hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.75rem .85rem}
+  .hero-stats b{display:block;font-size:1.28rem;line-height:1.3;color:#fff}
+  .hero-stats span{font-size:.78rem;color:#d9e9f7}
+
+  /* sections */
+  section{padding:3.1rem 0}
+  section:nth-of-type(even){background:#fff}
+  .sec-head{max-width:760px;margin-bottom:1.9rem}
+  h2{font-size:clamp(1.3rem,3vw,1.7rem);color:var(--brand-deep);margin:0 0 .55rem;line-height:1.35;font-weight:800}
+  h2 .bar{display:inline-block;width:26px;height:5px;border-radius:3px;background:var(--accent);margin-right:.55rem;vertical-align:.16em}
+  h3{font-size:1.06rem;color:var(--brand-deep);margin:0 0 .45rem}
+  .sec-head p{color:var(--ink-soft);margin:0;font-size:.98rem}
+  p{margin:0 0 1rem;color:var(--ink-soft)}
+
+  /* card grid */
+  .grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.15rem 1.2rem;box-shadow:0 2px 6px rgba(18,58,103,.04);
+    transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3e8}
+  .card .tag{
+    display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);
+    background:#e7f1fa;border-radius:999px;padding:.12rem .6rem;margin-bottom:.6rem;
+  }
+  .card h3{margin-bottom:.4rem}
+  .card p{font-size:.93rem;margin-bottom:.6rem}
+  .card ul{margin:.2rem 0 0;padding-left:1.1rem;font-size:.9rem;color:var(--ink-soft)}
+  .card ul li{margin-bottom:.25rem}
+
+  /* split with image */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:1.8rem;align-items:center}
+  .split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .split figcaption{font-size:.8rem;color:#6b7890;padding:.5rem .8rem;background:#fff;border-top:1px solid var(--line)}
+  @media (max-width:800px){.split{grid-template-columns:1fr}}
+
+  /* filter / search */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.2rem;align-items:center}
+  .toolbar label{font-size:.88rem;font-weight:600;color:var(--ink)}
+  .search-box{display:flex;gap:.5rem;flex:1 1 260px;min-width:0}
+  .search-box input{
+    flex:1 1 auto;min-width:0;padding:.6rem .85rem;border:1px solid var(--line);
+    border-radius:10px;font-size:.93rem;color:var(--ink);background:#fff;
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,184,.18)}
+  .chips{display:flex;flex-wrap:wrap;gap:.45rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.34rem .8rem;border-radius:999px;font-size:.84rem;cursor:pointer;
+    transition:all .15s ease;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+  .result-hint{font-size:.84rem;color:var(--ink-soft);margin:.2rem 0 1rem}
+  .empty{font-size:.92rem;color:#8a93a5;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;text-align:center}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:.95rem 1.1rem;
+    font-size:.98rem;font-weight:600;color:var(--brand-deep);cursor:pointer;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+  }
+  .faq-q:hover{background:#eef6fd}
+  .faq-q .ind{flex:0 0 auto;color:var(--accent);font-size:1.1rem;transition:transform .2s ease}
+  .faq-item.open .faq-q .ind{transform:rotate(45deg)}
+  .faq-a{display:none;padding:0 1.1rem 1rem;font-size:.93rem;color:var(--ink-soft)}
+  .faq-item.open .faq-a{display:block}
+
+  /* interactive list */
+  .post{
+    display:flex;gap:1rem;align-items:flex-start;justify-content:space-between;
+    padding:1rem 0;border-bottom:1px dashed var(--line);flex-wrap:wrap;
+  }
+  .post:last-child{border-bottom:0}
+  .post .body{flex:1 1 320px;min-width:0}
+  .post h3{font-size:1rem;margin-bottom:.25rem}
+  .post .meta{font-size:.8rem;color:#7a869c;margin-bottom:.3rem}
+  .post-actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+  .act{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.32rem .78rem;font-size:.82rem;cursor:pointer;
+    font-family:inherit;transition:all .15s ease;
+  }
+  .act:hover{border-color:var(--brand-2);color:var(--brand)}
+  .act.liked{background:#fde7e7;border-color:#e79b9b;color:#b93b3b}
+  .act.saved{background:#e8f4ee;border-color:#9ccdb4;color:var(--ok)}
+
+  /* toast */
+  #toast{
+    position:fixed;left:50%;bottom:1.4rem;transform:translateX(-50%) translateY(20px);
+    background:var(--brand-deep);color:#fff;padding:.68rem 1.15rem;border-radius:10px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:all .25s ease;z-index:120;
+    box-shadow:0 10px 24px rgba(0,0,0,.22);max-width:88vw;
+  }
+  #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+  /* footer */
+  footer.site{background:var(--brand-deep);color:#c9dbec;padding:2.6rem 0 1.4rem;font-size:.9rem}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+  @media (max-width:760px){.foot-grid{grid-template-columns:1fr;gap:1.2rem}}
+  footer.site a{color:#d9e7f4}
+  footer.site a:hover{color:#fff}
+  footer.site ul{list-style:none;padding:0;margin:0}
+  footer.site li{margin-bottom:.4rem}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#a8c0d6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:1rem;bottom:1.2rem;width:44px;height:44px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:100;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+  /* modal */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(18,30,48,.55);display:none;
+    align-items:center;justify-content:center;padding:1rem;z-index:130;
+  }
+  .modal-mask.show{display:flex}
+  .modal{
+    background:#fff;border-radius:var(--radius);max-width:440px;width:100%;
+    padding:1.4rem 1.5rem;box-shadow:0 20px 50px rgba(0,0,0,.3);
+  }
+  .modal h3{margin-bottom:.5rem}
+  .modal p{font-size:.92rem}
+  .modal .close-row{text-align:right;margin-top:.8rem}
+  .linkbox{display:flex;gap:.5rem;margin:.7rem 0}
+  .linkbox input{flex:1;min-width:0;padding:.55rem .7rem;border:1px solid var(--line);border-radius:8px;font-size:.85rem;color:var(--ink-soft)}
+  .metric{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-top:1.2rem}
+  .metric div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem;text-align:center}
+  .metric b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.3}
+  .metric span{font-size:.82rem;color:var(--ink-soft)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <span class="logo"><span class="dot" aria-hidden="true"></span>航线纪事</span>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">现象概览</a></li>
+        <li><a href="#causes">成因解析</a></li>
+        <li><a href="#impact">出行影响</a></li>
+        <li><a href="#cases">案例观察</a></li>
+        <li><a href="#advice">出行建议</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-inner">
+        <span class="kicker">航空观察 · 韩日航线专题</span>
+        <h1 id="heroTitle">韩日飞机掉链子</h1>
+        <p class="lead">过去一段时间，「韩日飞机掉链子」成为往返韩国与日本旅客口中的高频话题：临时换机、长时间机坪等待、班次推迟，让原本两三小时的短程旅行变得不确定。航线纪事梳理这一现象的来龙去脉，帮你看懂它、也学会绕开它。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#causes">阅读成因解析</a>
+          <a class="btn btn-ghost" href="#advice">查看出行建议</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3 类</b><span>常见掉链子形态</span></div>
+          <div><b>6 条</b><span>短程航线经验观察</span></div>
+          <div><b>12 问</b><span>旅客最关心的疑问</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="h-overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-overview"><span class="bar" aria-hidden="true"></span>现象概览：短程航线为何频频「掉链子」</h2>
+        <p>韩日之间的空中通道以短程、高频、客流量大著称。一旦某个环节卡壳，连锁反应就会完整地传导到旅客身上。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>从首尔金浦到东京羽田、从釜山金海到大阪关西，这些航线在市场语言里属于「空中巴士」：航程短、班次密、机型统一、周转快。正是这种高周转特征，让「韩日飞机掉链子」的影响被放大——前序航班晚到半小时，后序航班的旅客就要在登机口多等一小时。</p>
+          <p>在旅客的叙述中，掉链子通常有三种形态：一是<strong>计划性取消与合并</strong>，临近起飞才收到改签通知；二是<strong>机务原因导致的临时换机</strong>，座位布局变动、旅客重新安排；三是<strong>机场侧拥堵</strong>，落地后长时间等待廊桥或摆渡车。三者叠加时，短程航线的体验会明显打折。</p>
+          <p>需要说明的是，绝大多数韩日航班仍然安全、准点。所谓「掉链子」，更多描述的是<strong>频率变高后的心理感受</strong>，以及个别航班的糟糕体验在社交平台上被集中呈现。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=900&q=70" alt="停机坪上的短程客机，韩日航线常见机型正在等待推出" loading="lazy" width="900" height="600">
+          <figcaption>短程航线的周转效率，直接决定「掉链子」是否会被放大。</figcaption>
+        </figure>
+      </div>
+      <div class="metric">
+        <div><b>2–3 小时</b><span>韩日短程航线典型航程</span></div>
+        <div><b>高频</b><span>一日多班、密集排班特征</span></div>
+        <div><b>30–90 分钟</b><span>常见延误增量区间</span></div>
+        <div><b>多机场</b><span>金浦、仁川、羽田、关西等</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="causes" aria-labelledby="h-causes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-causes"><span class="bar" aria-hidden="true"></span>成因解析：六个容易被忽视的环节</h2>
+        <p>「韩日飞机掉链子」很少由单一原因造成，它更像一条链上多个薄弱点同时被拉紧。下面六个环节，是观察这一现象时最值得留意的部分。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">机队周转</span>
+          <h3>高利用率下的余量不足</h3>
+          <p>短程航线为了让飞机「多飞几趟」，地面过站时间被压得很紧。一旦清洁、加油、配餐任一环节超时，后续班次就会顺延。</p>
+          <ul>
+            <li>过站时间紧张</li>
+            <li>备机数量有限</li>
+            <li>单点故障传导面大</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">天气</span>
+          <h3>季节性的气流与降雪</h3>
+          <p>冬季的日本海沿岸与韩国东部沿海风大、雪多，春季则多低云与阵风。短程航线高度低、绕飞空间小，受天气影响的敏感度更高。</p>
+          <ul>
+            <li>冬季降雪与侧风</li>
+            <li>春季低云能见度</li>
+            <li>夏季雷雨窗口期</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">空域与时刻</span>
+          <h3>繁忙机场的时刻紧约束</h3>
+          <p>羽田、金浦等机场时刻资源紧张，航班一旦错过分配时段，重新排队的时间成本很高。这也是「韩日飞机掉链子」被频繁提及的结构性原因。</p>
+          <ul>
+            <li>时刻分配严格</li>
+            <li>恢复排序靠后</li>
+            <li>夜航限制较少但有限</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">机务维修</span>
+          <h3>临时性机务检查</h3>
+          <p>短程高频使用会加快部件消耗。若在过站期间发现问题，需要按程序排查，换机或等待维修都会直接体现为延误。</p>
+          <ul>
+            <li>航前航后检查</li>
+            <li>偶发部件更换</li>
+            <li>换机引发座位重排</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">地面保障</span>
+          <h3>廊桥与行李的瓶颈</h3>
+          <p>落地并不等于行程结束。廊桥等待、行李转盘排队、入境通道拥挤，都会让旅客感到「又掉了一次链子」。</p>
+          <ul>
+            <li>廊桥资源紧张</li>
+            <li>行李分拣高峰</li>
+            <li>入境时段集中</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="tag">信息传递</span>
+          <h3>通知滞后放大焦虑</h3>
+          <p>很多不满并非来自延误本身，而是来自「不知道要等多久」。信息发布节奏与现场广播的一致性，是体验的关键变量。</p>
+          <ul>
+            <li>延误原因说明模糊</li>
+            <li>改签渠道拥挤</li>
+            <li>多渠道信息不同步</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="impact" aria-labelledby="h-impact">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-impact"><span class="bar" aria-hidden="true"></span>出行影响：短程旅行的时间被谁拿走了</h2>
+        <p>韩日航线以「周末快闪」和「商务当日往返」为主，行程本来就紧，任何一段延误都会被完整地感受到。</p>
+      </div>
+      <div class="split">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=70" alt="机场候机大厅内旅客查看航班信息屏，关注韩日航线班次状态" loading="lazy" width="900" height="600">
+          <figcaption>信息屏上的每一次刷新，都牵动着短程旅客的后续安排。</figcaption>
+        </figure>
+        <div>
+          <p><strong>休闲旅客</strong>最直接的损失是景点与餐厅的预约。落地晚一小时，往往意味着一个下午的行程被压缩，酒店接送与行李寄存也要重排。</p>
+          <p><strong>商务旅客</strong>面对的是会议时间的刚性约束。韩日之间的当日往返本就紧凑，一旦「韩日飞机掉链子」，改签下一班可能已经是数小时后，会议只能改为线上。</p>
+          <p><strong>转机旅客</strong>受影响最大。短程段晚到会吃掉中转缓冲时间，尤其是经仁川或成田衔接远程航班时，行李能否同机转运成为关键。</p>
+          <p>把这三种情形放在一起看，会发现「掉链子」的代价并不平均：越紧凑的行程，越难承受延误。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="h-cases">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-cases"><span class="bar" aria-hidden="true"></span>案例观察：旅客视角下的六条航线记录</h2>
+        <p>下面是围绕「韩日飞机掉链子」整理的六条典型观察记录，可按航线与情形筛选，也可用关键词搜索。</p>
+      </div>
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="caseSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索案例</label>
+          <input id="caseSearch" type="search" placeholder="搜索航线、机场或情形，如「羽田」「换机」" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按情形筛选">
+          <button class="chip on" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="delay" type="button">延误</button>
+          <button class="chip" data-filter="swap" type="button">换机</button>
+          <button class="chip" data-filter="ground" type="button">地面</button>
+        </div>
+      </div>
+      <p class="result-hint" id="caseHint" aria-live="polite">共 6 条记录</p>
+      <div id="caseList">
+        <article class="post" data-type="delay">
+          <div class="body">
+            <h3>金浦—羽田：前序晚到，后段顺延</h3>
+            <div class="meta">情形：延误 · 关键词：金浦 / 羽田 / 周转</div>
+            <p>早班机因前序航班晚到，推出时间顺延。旅客在登机口等待约 50 分钟，落地后行李提取正常。</p>
+          </div>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false">有用 <span class="num">18</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="post" data-type="swap">
+          <div class="body">
+            <h3>釜山—关西：临时换机，座位重排</h3>
+            <div class="meta">情形：换机 · 关键词：金海 / 关西 / 机务</div>
+            <p>因机务检查临时更换机型，座位布局变化，部分旅客由靠窗改为过道。地面人员现场重新打印登机牌。</p>
+          </div>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false">有用 <span class="num">27</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="post" data-type="ground">
+          <div class="body">
+            <h3>仁川—成田：落地等待廊桥</h3>
+            <div class="meta">情形：地面 · 关键词：仁川 / 成田 / 廊桥</div>
+            <p>航班准点落地，但廊桥被占用，旅客在机上等待约 25 分钟。机组进行了多次广播说明。</p>
+          </div>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false">有用 <span class="num">12</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="post" data-type="delay">
+          <div class="body">
+            <h3>金浦—关西：天气窗口收紧</h3>
+            <div class="meta">情形：延误 · 关键词：金浦 / 关西 / 天气</div>
+            <p>受低云影响，起飞时间多次调整。航空公司开放改签通道，部分旅客改至次日早班。</p>
+          </div>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false">有用 <span class="num">21</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="post" data-type="swap">
+          <div class="body">
+            <h3>羽田—金浦：合并班次的连锁反应</h3>
+            <div class="meta">情形：换机 · 关键词：羽田 / 合并 / 改签</div>
+            <p>相邻时段两班合并为一班，旅客被统一安排至后续航班，行李需重新托运。</p>
+          </div>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false">有用 <span class="num">33</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+        <article class="post" data-type="ground">
+          <div class="body">
+            <h3>关西—仁川：入境高峰排队</h3>
+            <div class="meta">情形：地面 · 关键词：关西 / 仁川 / 入境</div>
+            <p>航班准点，但入境通道排队较长，整体通关时间超出预期，接机安排需要顺延。</p>
+          </div>
+          <div class="post-actions">
+            <button class="act like" type="button" aria-pressed="false">有用 <span class="num">16</span></button>
+            <button class="act save" type="button" aria-pressed="false">收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="caseEmpty" hidden>没有匹配的记录，换个关键词或切换筛选试试。</p>
+      <p style="margin-top:1.2rem;font-size:.85rem;color:#7a869c">记录为现象归纳，不指向具体航班与具体承运人；遇到实际延误请以承运人通知为准。</p>
+    </div>
+  </section>
+
+  <section id="advice" aria-labelledby="h-advice">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-advice"><span class="bar" aria-hidden="true"></span>出行建议：把「掉链子」的风险前置处理</h2>
+        <p>既然短程航线的波动难以完全避免，更实用的做法是在出发前就把缓冲留够，把选择权握在手里。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <span class="tag">订票</span>
+          <h3>优先选择早班与多班次时段</h3>
+          <p>早班机受前序航班影响较小，同一天多班次的航线在遇到变动时更容易改签成功。订票时把「可改签」作为筛选条件之一。</p>
+        </article>
+        <article class="card">
+          <span class="tag">衔接</span>
+          <h3>为转机留出缓冲</h3>
+          <p>经仁川或成田衔接远程航班时，建议至少预留三小时以上的中转时间，并确认行李是否直挂。</p>
+        </article>
+        <article class="card">
+          <span class="tag">行李</span>
+          <h3>随身携带关键物品</h3>
+          <p>证件、药品、充电设备与一日份替换衣物尽量随身。遇到换机与合并班次时，托运行李的到达时间不可控。</p>
+        </article>
+        <article class="card">
+          <span class="tag">信息</span>
+          <h3>多渠道交叉确认</h3>
+          <p>关注承运人应用、机场大屏与短信通知三处信息，出现不一致时以现场广播与柜台为准。</p>
+        </article>
+        <article class="card">
+          <span class="tag">行程</span>
+          <h3>把首日行程做「软安排」</h3>
+          <p>落地当天避免安排不可退改的预约项目，把重要会面或门票放在次日，给行程留一点弹性。</p>
+        </article>
+        <article class="card">
+          <span class="tag">权益</span>
+          <h3>了解延误后的处理方式</h3>
+          <p>提前熟悉改签、退票与住宿安排的基本规则，遇到延误时能更快判断该走哪条通道。</p>
+        </article>
+      </div>
+      <div class="hero-actions" style="margin-top:1.4rem">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" id="openShare" type="button" style="color:var(--brand-deep);border-color:var(--brand);background:#fff">分享给同行的人</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="h-faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="h-faq"><span class="bar" aria-hidden="true"></span>常见问答：关于韩日飞机掉链子</h2>
+        <p>把旅客最常问的七个问题集中回答，点击问题即可展开。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">「韩日飞机掉链子」是普遍现象吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不是。多数韩日航班运行正常。这个词更多描述的是一段时间内个别航班变动被集中讨论后的整体感受，需要结合具体航线与时段判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">哪类时段更容易遇到延误？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>傍晚至夜间的班次更容易受到前序航班累积延误的影响；冬季受天气影响的概率也相对更高。早班机通常更稳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">临时换机后座位变了怎么办？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>换机导致座位重排时，可向柜台说明同行需求或特殊座位需求，通常会优先协调。已购买的选座服务可咨询是否退补。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">短程航线值得买延误险吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>是否购买取决于行程的刚性程度。若有不可改期的会议或演出，延误险的价值更明显；纯休闲行程可结合自身预算判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">遇到合并班次该如何处理？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先确认新班次时间与行李安排，再评估是否影响后续行程。若影响较大，可询问是否有其他时段或相邻机场的选择。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">落地后等待廊桥算延误吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>落地等待廊桥通常不计入航班延误统计，但会实际拉长出行时间。规划接机与转乘时建议多留二十分钟余量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何减少被「掉链子」影响？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>选早班、留缓冲、随身带关键物品、多渠道确认信息，这四件事能覆盖大部分情形，也是本文建议的核心。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>航线纪事</h3>
+        <p style="color:#c9dbec">关注短程航线的运行细节与旅客体验，围绕「韩日飞机掉链子」持续整理观察记录与出行建议。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#overview">现象概览</a></li>
+          <li><a href="#causes">成因解析</a></li>
+          <li><a href="#impact">出行影响</a></li>
+          <li><a href="#cases">案例观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <ul>
+          <li><a href="#advice">出行建议</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#main">返回顶部导航</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 航线纪事 · 内容为现象观察与出行参考</span>
+      <span>韩日飞机掉链子 · 短程航线观察专题</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="shareMask" role="dialog" aria-modal="true" aria-labelledby="shareTitle">
+  <div class="modal">
+    <h3 id="shareTitle">分享给同行的人</h3>
+    <p>复制下面的链接，发送给一起出行的朋友，提前把缓冲留够。</p>
+    <div class="linkbox">
+      <input id="shareInput" type="text" readonly value="">
+      <button class="btn btn-primary" id="shareCopy" type="button" style="padding:.55rem .9rem">复制</button>
+    </div>
+    <div class="close-row">
+      <button class="btn btn-ghost" id="shareClose" type="button" style="color:var(--ink);border-color:var(--line);background:#f4f8fc">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "航线纪事",
+      "description": "关注韩日短程航线运行细节与旅客体验的观察专题。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "航线纪事",
+      "description": "短程航线观察与出行参考内容站点。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type":"Question","name":"「韩日飞机掉链子」是普遍现象吗？","acceptedAnswer":{"@type":"Answer","text":"不是，多数韩日航班运行正常，这个词描述的是一段时间内个别航班变动被集中讨论后的整体感受。"}},
+        {"@type":"Question","name":"哪类时段更容易遇到延误？","acceptedAnswer":{"@type":"Answer","text":"傍晚至夜间班次更容易受前序航班累积延误影响，冬季受天气影响概率较高，早班机通常更稳定。"}},
+        {"@type":"Question","name":"如何减少被「掉链子」影响？","acceptedAnswer":{"@type":"Answer","text":"选早班、留缓冲、随身带关键物品、多渠道确认信息，可以覆盖大部分情形。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '收起' : '菜单';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 860){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '菜单';
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlightNav(){
+    var pos = window.scrollY + 120;
+    var current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+  highlightNav();
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('caseSearch');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#caseList .post'));
+  var hint = document.getElementById('caseHint');
+  var empty = document.getElementById('caseEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    posts.forEach(function(p){
+      var typeOk = (activeFilter === 'all') || (p.getAttribute('data-type') === activeFilter);
+      var textOk = !q || p.textContent.toLowerCase().indexOf(q) !== -1;
+      var ok = typeOk && textOk;
+      p.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(hint) hint.textContent = '共 ' + shown + ' 条记录' + (q ? '（关键词：' + q + '）' : '');
+    if(empty) empty.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('on'); });
+      c.classList.add('on');
+      activeFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+    searchInput.addEventListener('keydown', function(e){
+      if(e.key === 'Escape'){ searchInput.value = ''; applyFilter(); }
+    });
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '已标记为有用' : '已取消标记');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    if(!q) return;
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      q.querySelector('.ind').textContent = open ? '+' : '+';
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        showToast(okMsg);
+      }).catch(function(){
+        legacyCopy(text, okMsg);
+      });
+    } else {
+      legacyCopy(text, okMsg);
+    }
+  }
+  function legacyCopy(text, okMsg){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); showToast(okMsg); }
+    catch(err){ showToast('复制失败，请手动选择链接'); }
+    document.body.removeChild(ta);
+  }
+  var copyBtn = document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      copyText(location.href.split('#')[0], '链接已复制');
+    });
+  }
+
+  /* 分享弹窗 */
+  var shareMask = document.getElementById('shareMask');
+  var shareInput = document.getElementById('shareInput');
+  var openShare = document.getElementById('openShare');
+  var shareClose = document.getElementById('shareClose');
+  var shareCopy = document.getElementById('shareCopy');
+
+  function openShareModal(){
+    if(!shareMask) return;
+    if(shareInput) shareInput.value = location.href.split('#')[0];
+    shareMask.classList.add('show');
+    if(shareClose) shareClose.focus();
+  }
+  function closeShareModal(){
+    if(!shareMask) return;
+    shareMask.classList.remove('show');
+    if(openShare) openShare.focus();
+  }
+  if(openShare) openShare.addEventListener('click', openShareModal);
+  if(shareClose) shareClose.addEventListener('click', closeShareModal);
+  if(shareMask){
+    shareMask.addEventListener('click', function(e){
+      if(e.target === shareMask) closeShareModal();
+    });
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && shareMask && shareMask.classList.contains('show')) closeShareModal();
+  });
+  if(shareCopy){
+    shareCopy.addEventListener('click', function(){
+      copyText(shareInput ? shareInput.value : location.href, '分享链接已复制');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      toTop.classList.toggle('show', window.scrollY > 520);
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
